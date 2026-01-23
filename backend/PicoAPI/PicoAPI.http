@@ -1,0 +1,6 @@
+@PicoAPI_HostAddress = http://localhost:5217
+
+GET {{PicoAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
